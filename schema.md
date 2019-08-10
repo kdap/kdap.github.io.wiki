@@ -13,7 +13,7 @@ Our focus is on Wikipedia articles, which are the main source of knowledge for t
 
 
 * **<Title>** stores the title of the article.
-* **<Instance>** stores all the information related to a particular edit, containing the following tags:
+**<Instance>** stores all the information related to a particular edit, containing the following tags:
 * **<TimeStamp>** stores the date and time of the edit.
 * **<Contributors>** stores the editors' information using the subtags **<OwnerUserId>** and **<OwnerUserName>**.
 * **<EditDetails>** stores the comment related to the edit.
