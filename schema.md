@@ -5,6 +5,6 @@
 * Text of the current and all the previous revisions as XML files with defined [wrapper format](https://www.mediawiki.org/xml/export-0.8.xsd). 
 * Information about other Wikipedia pages like *Talk*, *User Talk*, *Templates*, etc. 
 
-![](https://github.com/kdap/kdap.github.io/files/3488682/wiki_knol.pdf)
+![Wikipedia](https://github.com/kdap/kdap.github.io/files/3488682/wiki_knol.pdf)
 
 Our focus is on Wikipedia articles, which are the main source of knowledge for the people. The XML dump of articles contains information like, title and edits in the form of revisions. Each revision has details like, date and time of the edit, editors' information, comments, if any and the actual edits in text form. For every such detail a tag has been defined. The XML dump may contain multiple pages, each representing a different article. Each article is considered as **<KnowledgeData>** in Knol-ML format. Fig. \ref{fig:wiki_knol} depicts the Knol-ML format for Wikipedia data. The details of the tags are as follows:
