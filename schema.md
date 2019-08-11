@@ -19,3 +19,9 @@ Our focus is on Wikipedia articles, which are the main source of knowledge for t
 * **\<EditDetails\>** stores the comment related to the edit.
 * **\<Body\>** stores the actual edit in the **\<Text\>** subtag.
 
+# QnA Based Data
+Unlike wiki-based portals, knowledge building in QnA-based portals like, Stack overflow\footnote{https://stackoverflow.com/} and Quora\footnote{https://www.quora.com/}, develops through a series of discussions on a particular topic. The highlight of these portals is the explicitness of knowledge as the crowd provides question specific answers.
+
+Portals like *Stack Overflow* and *Ask Ubuntu* are part of *Stack Exchange Network*. Currently, there are 185 QnA-based portals maintained by Stack Exchange. Domain of these portals varies from programming to music. Similar to Wikipedia, Stack Exchange provides data dump of its websites in XML format. Data dump of each portal contains eight XML files, namely *Posts.xml*, *PostHistory.xml*, *Users.xml*, *Comments.xml*, *Tags.xml*, *Votes.xml*, *Badges.xml* and *PostLinks.xml*, each of which contains different set of information. For example, *Posts.xml* contains all the questions and answers. *Users.xml* contains information related to all the users, *Comments.xml* contains comments of posts and related information. 
+
+Most of the QnA portals follow a similar kind of structure as depicted in Fig. \ref{fig3}. A user can perform various tasks like asking a question, answering, posting comments, upvoting or downvoting a post, etc. Domain-specific portals like Stack Overflow and Math Overflow are known to provide good solutions to specific questions. Whereas, general QnA portals like Quora and Yahoo! Answers are famous for covering a wide range of topics. Quora and Yahoo! Answers do not release their dataset, but researchers have crawled research specific datasets from these portals.
